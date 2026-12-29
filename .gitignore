@@ -1,0 +1,14 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+
+# local secrets & env
+.env
+.env.*
+
+# caches / dependencies
+node_modules/
+__pycache__/
+.venv/
+*.log
